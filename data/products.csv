@@ -1,0 +1,16 @@
+product_id,category,product_name,unit_price,margin_rate
+P001,Electronics,Wireless Earbuds,1999,0.28
+P002,Electronics,Smart Watch,3499,0.25
+P003,Electronics,Bluetooth Speaker,2499,0.3
+P004,Home & Kitchen,Mixer Grinder,2899,0.22
+P005,Home & Kitchen,Air Fryer,5999,0.24
+P006,Home & Kitchen,Water Bottle,599,0.38
+P007,Fashion,Running Shoes,2799,0.32
+P008,Fashion,Backpack,1499,0.35
+P009,Fashion,Cotton T-Shirt,799,0.42
+P010,Beauty,Face Serum,699,0.45
+P011,Beauty,Hair Dryer,1799,0.31
+P012,Sports,Yoga Mat,999,0.4
+P013,Sports,Dumbbell Set,2199,0.27
+P014,Books,Business Bestseller,499,0.48
+P015,Books,Data Analytics Handbook,899,0.44

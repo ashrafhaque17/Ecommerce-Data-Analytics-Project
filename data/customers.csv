@@ -1,0 +1,851 @@
+customer_id,customer_name,city,state,age_group,customer_segment
+C0001,Customer 0001,Pune,Maharashtra,18-25,Loyal
+C0002,Customer 0002,Hyderabad,Telangana,26-35,New
+C0003,Customer 0003,Delhi,Delhi,18-25,Loyal
+C0004,Customer 0004,Jaipur,Rajasthan,18-25,Loyal
+C0005,Customer 0005,Kolkata,West Bengal,18-25,New
+C0006,Customer 0006,Pune,Maharashtra,26-35,New
+C0007,Customer 0007,Jaipur,Rajasthan,55+,New
+C0008,Customer 0008,Jaipur,Rajasthan,26-35,Loyal
+C0009,Customer 0009,Jaipur,Rajasthan,46-55,New
+C0010,Customer 0010,Ahmedabad,Gujarat,55+,Returning
+C0011,Customer 0011,Mumbai,Maharashtra,26-35,Loyal
+C0012,Customer 0012,Kolkata,West Bengal,36-45,Returning
+C0013,Customer 0013,Delhi,Delhi,26-35,Returning
+C0014,Customer 0014,Pune,Maharashtra,18-25,Returning
+C0015,Customer 0015,Pune,Maharashtra,36-45,Returning
+C0016,Customer 0016,Lucknow,Uttar Pradesh,36-45,New
+C0017,Customer 0017,Ahmedabad,Gujarat,55+,New
+C0018,Customer 0018,Kolkata,West Bengal,18-25,Loyal
+C0019,Customer 0019,Hyderabad,Telangana,55+,Returning
+C0020,Customer 0020,Lucknow,Uttar Pradesh,26-35,Loyal
+C0021,Customer 0021,Pune,Maharashtra,18-25,Loyal
+C0022,Customer 0022,Bengaluru,Karnataka,36-45,New
+C0023,Customer 0023,Bengaluru,Karnataka,18-25,Returning
+C0024,Customer 0024,Hyderabad,Telangana,46-55,Loyal
+C0025,Customer 0025,Chennai,Tamil Nadu,26-35,Returning
+C0026,Customer 0026,Chennai,Tamil Nadu,26-35,Loyal
+C0027,Customer 0027,Hyderabad,Telangana,18-25,Loyal
+C0028,Customer 0028,Delhi,Delhi,55+,Loyal
+C0029,Customer 0029,Bengaluru,Karnataka,26-35,Returning
+C0030,Customer 0030,Kolkata,West Bengal,36-45,Loyal
+C0031,Customer 0031,Jaipur,Rajasthan,26-35,Loyal
+C0032,Customer 0032,Chennai,Tamil Nadu,18-25,New
+C0033,Customer 0033,Mumbai,Maharashtra,36-45,Returning
+C0034,Customer 0034,Hyderabad,Telangana,18-25,New
+C0035,Customer 0035,Lucknow,Uttar Pradesh,36-45,New
+C0036,Customer 0036,Ahmedabad,Gujarat,46-55,Loyal
+C0037,Customer 0037,Ahmedabad,Gujarat,26-35,Returning
+C0038,Customer 0038,Delhi,Delhi,26-35,Loyal
+C0039,Customer 0039,Jaipur,Rajasthan,55+,Returning
+C0040,Customer 0040,Lucknow,Uttar Pradesh,46-55,Loyal
+C0041,Customer 0041,Kolkata,West Bengal,36-45,New
+C0042,Customer 0042,Delhi,Delhi,55+,Returning
+C0043,Customer 0043,Pune,Maharashtra,18-25,New
+C0044,Customer 0044,Delhi,Delhi,26-35,Loyal
+C0045,Customer 0045,Kolkata,West Bengal,55+,New
+C0046,Customer 0046,Kolkata,West Bengal,46-55,Loyal
+C0047,Customer 0047,Ahmedabad,Gujarat,55+,Returning
+C0048,Customer 0048,Jaipur,Rajasthan,18-25,Loyal
+C0049,Customer 0049,Pune,Maharashtra,55+,Returning
+C0050,Customer 0050,Chennai,Tamil Nadu,18-25,Returning
+C0051,Customer 0051,Kolkata,West Bengal,26-35,Returning
+C0052,Customer 0052,Mumbai,Maharashtra,36-45,Loyal
+C0053,Customer 0053,Delhi,Delhi,55+,New
+C0054,Customer 0054,Hyderabad,Telangana,55+,Loyal
+C0055,Customer 0055,Bengaluru,Karnataka,26-35,Returning
+C0056,Customer 0056,Delhi,Delhi,55+,Loyal
+C0057,Customer 0057,Mumbai,Maharashtra,55+,Returning
+C0058,Customer 0058,Ahmedabad,Gujarat,18-25,New
+C0059,Customer 0059,Chennai,Tamil Nadu,36-45,New
+C0060,Customer 0060,Mumbai,Maharashtra,26-35,Loyal
+C0061,Customer 0061,Pune,Maharashtra,18-25,Loyal
+C0062,Customer 0062,Ahmedabad,Gujarat,18-25,Loyal
+C0063,Customer 0063,Delhi,Delhi,26-35,Loyal
+C0064,Customer 0064,Ahmedabad,Gujarat,55+,New
+C0065,Customer 0065,Hyderabad,Telangana,55+,Loyal
+C0066,Customer 0066,Kolkata,West Bengal,26-35,Loyal
+C0067,Customer 0067,Bengaluru,Karnataka,36-45,Returning
+C0068,Customer 0068,Chennai,Tamil Nadu,46-55,Loyal
+C0069,Customer 0069,Ahmedabad,Gujarat,18-25,New
+C0070,Customer 0070,Bengaluru,Karnataka,18-25,Returning
+C0071,Customer 0071,Mumbai,Maharashtra,55+,Loyal
+C0072,Customer 0072,Bengaluru,Karnataka,55+,New
+C0073,Customer 0073,Mumbai,Maharashtra,18-25,Loyal
+C0074,Customer 0074,Mumbai,Maharashtra,26-35,New
+C0075,Customer 0075,Mumbai,Maharashtra,36-45,New
+C0076,Customer 0076,Jaipur,Rajasthan,26-35,Returning
+C0077,Customer 0077,Ahmedabad,Gujarat,26-35,Loyal
+C0078,Customer 0078,Delhi,Delhi,55+,Loyal
+C0079,Customer 0079,Ahmedabad,Gujarat,26-35,Returning
+C0080,Customer 0080,Kolkata,West Bengal,26-35,New
+C0081,Customer 0081,Pune,Maharashtra,46-55,Returning
+C0082,Customer 0082,Kolkata,West Bengal,46-55,Returning
+C0083,Customer 0083,Mumbai,Maharashtra,18-25,New
+C0084,Customer 0084,Kolkata,West Bengal,36-45,New
+C0085,Customer 0085,Bengaluru,Karnataka,26-35,New
+C0086,Customer 0086,Jaipur,Rajasthan,46-55,New
+C0087,Customer 0087,Kolkata,West Bengal,26-35,Returning
+C0088,Customer 0088,Ahmedabad,Gujarat,26-35,New
+C0089,Customer 0089,Ahmedabad,Gujarat,55+,New
+C0090,Customer 0090,Mumbai,Maharashtra,55+,New
+C0091,Customer 0091,Pune,Maharashtra,26-35,New
+C0092,Customer 0092,Kolkata,West Bengal,46-55,Returning
+C0093,Customer 0093,Bengaluru,Karnataka,46-55,New
+C0094,Customer 0094,Delhi,Delhi,46-55,New
+C0095,Customer 0095,Kolkata,West Bengal,36-45,Returning
+C0096,Customer 0096,Hyderabad,Telangana,46-55,Loyal
+C0097,Customer 0097,Jaipur,Rajasthan,46-55,New
+C0098,Customer 0098,Bengaluru,Karnataka,36-45,New
+C0099,Customer 0099,Mumbai,Maharashtra,55+,Loyal
+C0100,Customer 0100,Jaipur,Rajasthan,18-25,Loyal
+C0101,Customer 0101,Chennai,Tamil Nadu,18-25,New
+C0102,Customer 0102,Lucknow,Uttar Pradesh,46-55,Loyal
+C0103,Customer 0103,Jaipur,Rajasthan,26-35,New
+C0104,Customer 0104,Jaipur,Rajasthan,18-25,New
+C0105,Customer 0105,Pune,Maharashtra,55+,New
+C0106,Customer 0106,Bengaluru,Karnataka,46-55,New
+C0107,Customer 0107,Lucknow,Uttar Pradesh,26-35,Loyal
+C0108,Customer 0108,Lucknow,Uttar Pradesh,18-25,Loyal
+C0109,Customer 0109,Pune,Maharashtra,46-55,Loyal
+C0110,Customer 0110,Lucknow,Uttar Pradesh,55+,Loyal
+C0111,Customer 0111,Chennai,Tamil Nadu,36-45,New
+C0112,Customer 0112,Chennai,Tamil Nadu,26-35,Returning
+C0113,Customer 0113,Kolkata,West Bengal,26-35,Loyal
+C0114,Customer 0114,Hyderabad,Telangana,46-55,Returning
+C0115,Customer 0115,Pune,Maharashtra,18-25,Returning
+C0116,Customer 0116,Lucknow,Uttar Pradesh,55+,New
+C0117,Customer 0117,Pune,Maharashtra,55+,New
+C0118,Customer 0118,Jaipur,Rajasthan,36-45,New
+C0119,Customer 0119,Chennai,Tamil Nadu,18-25,New
+C0120,Customer 0120,Chennai,Tamil Nadu,36-45,New
+C0121,Customer 0121,Ahmedabad,Gujarat,55+,Loyal
+C0122,Customer 0122,Hyderabad,Telangana,55+,Loyal
+C0123,Customer 0123,Jaipur,Rajasthan,18-25,Loyal
+C0124,Customer 0124,Jaipur,Rajasthan,36-45,Loyal
+C0125,Customer 0125,Pune,Maharashtra,26-35,Returning
+C0126,Customer 0126,Pune,Maharashtra,18-25,Loyal
+C0127,Customer 0127,Jaipur,Rajasthan,26-35,Returning
+C0128,Customer 0128,Hyderabad,Telangana,55+,New
+C0129,Customer 0129,Chennai,Tamil Nadu,26-35,Loyal
+C0130,Customer 0130,Hyderabad,Telangana,55+,Returning
+C0131,Customer 0131,Hyderabad,Telangana,18-25,New
+C0132,Customer 0132,Kolkata,West Bengal,36-45,New
+C0133,Customer 0133,Mumbai,Maharashtra,36-45,New
+C0134,Customer 0134,Hyderabad,Telangana,26-35,Loyal
+C0135,Customer 0135,Ahmedabad,Gujarat,55+,Loyal
+C0136,Customer 0136,Kolkata,West Bengal,55+,New
+C0137,Customer 0137,Pune,Maharashtra,18-25,Loyal
+C0138,Customer 0138,Delhi,Delhi,55+,New
+C0139,Customer 0139,Chennai,Tamil Nadu,55+,Loyal
+C0140,Customer 0140,Delhi,Delhi,46-55,New
+C0141,Customer 0141,Mumbai,Maharashtra,36-45,Returning
+C0142,Customer 0142,Mumbai,Maharashtra,36-45,New
+C0143,Customer 0143,Bengaluru,Karnataka,18-25,Returning
+C0144,Customer 0144,Jaipur,Rajasthan,46-55,Loyal
+C0145,Customer 0145,Delhi,Delhi,26-35,New
+C0146,Customer 0146,Delhi,Delhi,46-55,New
+C0147,Customer 0147,Delhi,Delhi,36-45,Returning
+C0148,Customer 0148,Bengaluru,Karnataka,36-45,New
+C0149,Customer 0149,Pune,Maharashtra,46-55,New
+C0150,Customer 0150,Ahmedabad,Gujarat,26-35,New
+C0151,Customer 0151,Ahmedabad,Gujarat,36-45,Returning
+C0152,Customer 0152,Bengaluru,Karnataka,26-35,New
+C0153,Customer 0153,Bengaluru,Karnataka,46-55,Returning
+C0154,Customer 0154,Hyderabad,Telangana,18-25,Returning
+C0155,Customer 0155,Chennai,Tamil Nadu,55+,Returning
+C0156,Customer 0156,Jaipur,Rajasthan,36-45,New
+C0157,Customer 0157,Pune,Maharashtra,36-45,New
+C0158,Customer 0158,Lucknow,Uttar Pradesh,36-45,New
+C0159,Customer 0159,Pune,Maharashtra,55+,Returning
+C0160,Customer 0160,Chennai,Tamil Nadu,36-45,Returning
+C0161,Customer 0161,Lucknow,Uttar Pradesh,55+,New
+C0162,Customer 0162,Kolkata,West Bengal,55+,New
+C0163,Customer 0163,Hyderabad,Telangana,18-25,Loyal
+C0164,Customer 0164,Kolkata,West Bengal,18-25,Loyal
+C0165,Customer 0165,Jaipur,Rajasthan,26-35,Returning
+C0166,Customer 0166,Kolkata,West Bengal,18-25,Loyal
+C0167,Customer 0167,Chennai,Tamil Nadu,55+,Returning
+C0168,Customer 0168,Pune,Maharashtra,36-45,Loyal
+C0169,Customer 0169,Hyderabad,Telangana,46-55,Returning
+C0170,Customer 0170,Kolkata,West Bengal,36-45,Loyal
+C0171,Customer 0171,Delhi,Delhi,26-35,Returning
+C0172,Customer 0172,Kolkata,West Bengal,26-35,Loyal
+C0173,Customer 0173,Lucknow,Uttar Pradesh,36-45,Returning
+C0174,Customer 0174,Jaipur,Rajasthan,18-25,Returning
+C0175,Customer 0175,Hyderabad,Telangana,26-35,Returning
+C0176,Customer 0176,Lucknow,Uttar Pradesh,55+,Loyal
+C0177,Customer 0177,Chennai,Tamil Nadu,46-55,Returning
+C0178,Customer 0178,Ahmedabad,Gujarat,26-35,Loyal
+C0179,Customer 0179,Ahmedabad,Gujarat,26-35,Loyal
+C0180,Customer 0180,Pune,Maharashtra,36-45,Loyal
+C0181,Customer 0181,Lucknow,Uttar Pradesh,36-45,New
+C0182,Customer 0182,Bengaluru,Karnataka,36-45,New
+C0183,Customer 0183,Bengaluru,Karnataka,26-35,New
+C0184,Customer 0184,Mumbai,Maharashtra,26-35,Returning
+C0185,Customer 0185,Lucknow,Uttar Pradesh,18-25,Returning
+C0186,Customer 0186,Kolkata,West Bengal,55+,New
+C0187,Customer 0187,Kolkata,West Bengal,46-55,Returning
+C0188,Customer 0188,Bengaluru,Karnataka,26-35,Loyal
+C0189,Customer 0189,Mumbai,Maharashtra,18-25,Returning
+C0190,Customer 0190,Bengaluru,Karnataka,26-35,Loyal
+C0191,Customer 0191,Jaipur,Rajasthan,46-55,New
+C0192,Customer 0192,Jaipur,Rajasthan,26-35,New
+C0193,Customer 0193,Ahmedabad,Gujarat,26-35,Returning
+C0194,Customer 0194,Jaipur,Rajasthan,55+,Loyal
+C0195,Customer 0195,Chennai,Tamil Nadu,46-55,Loyal
+C0196,Customer 0196,Jaipur,Rajasthan,46-55,Loyal
+C0197,Customer 0197,Ahmedabad,Gujarat,26-35,Loyal
+C0198,Customer 0198,Ahmedabad,Gujarat,46-55,Returning
+C0199,Customer 0199,Bengaluru,Karnataka,36-45,Loyal
+C0200,Customer 0200,Ahmedabad,Gujarat,26-35,Returning
+C0201,Customer 0201,Ahmedabad,Gujarat,18-25,Loyal
+C0202,Customer 0202,Hyderabad,Telangana,26-35,Returning
+C0203,Customer 0203,Chennai,Tamil Nadu,36-45,Loyal
+C0204,Customer 0204,Pune,Maharashtra,26-35,New
+C0205,Customer 0205,Bengaluru,Karnataka,46-55,Loyal
+C0206,Customer 0206,Delhi,Delhi,26-35,New
+C0207,Customer 0207,Kolkata,West Bengal,46-55,Returning
+C0208,Customer 0208,Jaipur,Rajasthan,46-55,Returning
+C0209,Customer 0209,Mumbai,Maharashtra,26-35,Returning
+C0210,Customer 0210,Kolkata,West Bengal,55+,Loyal
+C0211,Customer 0211,Mumbai,Maharashtra,55+,Returning
+C0212,Customer 0212,Ahmedabad,Gujarat,18-25,Returning
+C0213,Customer 0213,Hyderabad,Telangana,46-55,Returning
+C0214,Customer 0214,Jaipur,Rajasthan,55+,Loyal
+C0215,Customer 0215,Bengaluru,Karnataka,46-55,New
+C0216,Customer 0216,Hyderabad,Telangana,46-55,Returning
+C0217,Customer 0217,Mumbai,Maharashtra,46-55,Returning
+C0218,Customer 0218,Kolkata,West Bengal,26-35,Returning
+C0219,Customer 0219,Delhi,Delhi,55+,Loyal
+C0220,Customer 0220,Mumbai,Maharashtra,46-55,Loyal
+C0221,Customer 0221,Lucknow,Uttar Pradesh,18-25,New
+C0222,Customer 0222,Kolkata,West Bengal,26-35,Returning
+C0223,Customer 0223,Delhi,Delhi,18-25,Returning
+C0224,Customer 0224,Kolkata,West Bengal,36-45,New
+C0225,Customer 0225,Ahmedabad,Gujarat,36-45,Returning
+C0226,Customer 0226,Kolkata,West Bengal,36-45,Returning
+C0227,Customer 0227,Hyderabad,Telangana,18-25,Returning
+C0228,Customer 0228,Mumbai,Maharashtra,55+,New
+C0229,Customer 0229,Chennai,Tamil Nadu,26-35,Loyal
+C0230,Customer 0230,Pune,Maharashtra,18-25,New
+C0231,Customer 0231,Bengaluru,Karnataka,26-35,New
+C0232,Customer 0232,Lucknow,Uttar Pradesh,26-35,New
+C0233,Customer 0233,Delhi,Delhi,46-55,Loyal
+C0234,Customer 0234,Pune,Maharashtra,55+,New
+C0235,Customer 0235,Ahmedabad,Gujarat,36-45,Returning
+C0236,Customer 0236,Delhi,Delhi,55+,Loyal
+C0237,Customer 0237,Pune,Maharashtra,26-35,Returning
+C0238,Customer 0238,Pune,Maharashtra,55+,New
+C0239,Customer 0239,Hyderabad,Telangana,55+,Loyal
+C0240,Customer 0240,Kolkata,West Bengal,46-55,Loyal
+C0241,Customer 0241,Bengaluru,Karnataka,18-25,Loyal
+C0242,Customer 0242,Bengaluru,Karnataka,18-25,Loyal
+C0243,Customer 0243,Hyderabad,Telangana,55+,New
+C0244,Customer 0244,Lucknow,Uttar Pradesh,18-25,Returning
+C0245,Customer 0245,Jaipur,Rajasthan,46-55,Loyal
+C0246,Customer 0246,Chennai,Tamil Nadu,18-25,Loyal
+C0247,Customer 0247,Chennai,Tamil Nadu,18-25,Returning
+C0248,Customer 0248,Ahmedabad,Gujarat,18-25,Returning
+C0249,Customer 0249,Chennai,Tamil Nadu,46-55,Loyal
+C0250,Customer 0250,Delhi,Delhi,46-55,New
+C0251,Customer 0251,Jaipur,Rajasthan,36-45,Loyal
+C0252,Customer 0252,Jaipur,Rajasthan,46-55,Returning
+C0253,Customer 0253,Kolkata,West Bengal,55+,Returning
+C0254,Customer 0254,Chennai,Tamil Nadu,26-35,New
+C0255,Customer 0255,Hyderabad,Telangana,46-55,New
+C0256,Customer 0256,Ahmedabad,Gujarat,55+,Loyal
+C0257,Customer 0257,Kolkata,West Bengal,36-45,New
+C0258,Customer 0258,Ahmedabad,Gujarat,36-45,New
+C0259,Customer 0259,Ahmedabad,Gujarat,26-35,Returning
+C0260,Customer 0260,Hyderabad,Telangana,36-45,Returning
+C0261,Customer 0261,Lucknow,Uttar Pradesh,36-45,Loyal
+C0262,Customer 0262,Mumbai,Maharashtra,55+,New
+C0263,Customer 0263,Pune,Maharashtra,26-35,Loyal
+C0264,Customer 0264,Kolkata,West Bengal,46-55,Loyal
+C0265,Customer 0265,Bengaluru,Karnataka,46-55,Loyal
+C0266,Customer 0266,Ahmedabad,Gujarat,46-55,New
+C0267,Customer 0267,Pune,Maharashtra,36-45,New
+C0268,Customer 0268,Kolkata,West Bengal,26-35,Returning
+C0269,Customer 0269,Lucknow,Uttar Pradesh,36-45,Returning
+C0270,Customer 0270,Jaipur,Rajasthan,55+,Returning
+C0271,Customer 0271,Kolkata,West Bengal,55+,Returning
+C0272,Customer 0272,Chennai,Tamil Nadu,46-55,Returning
+C0273,Customer 0273,Hyderabad,Telangana,36-45,New
+C0274,Customer 0274,Pune,Maharashtra,26-35,Returning
+C0275,Customer 0275,Pune,Maharashtra,55+,Loyal
+C0276,Customer 0276,Delhi,Delhi,26-35,New
+C0277,Customer 0277,Ahmedabad,Gujarat,36-45,Loyal
+C0278,Customer 0278,Lucknow,Uttar Pradesh,55+,Loyal
+C0279,Customer 0279,Hyderabad,Telangana,18-25,New
+C0280,Customer 0280,Hyderabad,Telangana,26-35,Returning
+C0281,Customer 0281,Delhi,Delhi,36-45,New
+C0282,Customer 0282,Jaipur,Rajasthan,26-35,Returning
+C0283,Customer 0283,Mumbai,Maharashtra,18-25,Loyal
+C0284,Customer 0284,Hyderabad,Telangana,26-35,Loyal
+C0285,Customer 0285,Ahmedabad,Gujarat,18-25,New
+C0286,Customer 0286,Lucknow,Uttar Pradesh,36-45,Returning
+C0287,Customer 0287,Ahmedabad,Gujarat,46-55,Returning
+C0288,Customer 0288,Delhi,Delhi,18-25,Returning
+C0289,Customer 0289,Ahmedabad,Gujarat,18-25,New
+C0290,Customer 0290,Kolkata,West Bengal,46-55,New
+C0291,Customer 0291,Lucknow,Uttar Pradesh,18-25,New
+C0292,Customer 0292,Delhi,Delhi,55+,Returning
+C0293,Customer 0293,Pune,Maharashtra,26-35,New
+C0294,Customer 0294,Jaipur,Rajasthan,46-55,Loyal
+C0295,Customer 0295,Lucknow,Uttar Pradesh,55+,New
+C0296,Customer 0296,Jaipur,Rajasthan,46-55,Returning
+C0297,Customer 0297,Ahmedabad,Gujarat,36-45,Loyal
+C0298,Customer 0298,Kolkata,West Bengal,36-45,Loyal
+C0299,Customer 0299,Lucknow,Uttar Pradesh,18-25,Loyal
+C0300,Customer 0300,Pune,Maharashtra,26-35,Loyal
+C0301,Customer 0301,Bengaluru,Karnataka,36-45,Loyal
+C0302,Customer 0302,Pune,Maharashtra,26-35,New
+C0303,Customer 0303,Delhi,Delhi,55+,New
+C0304,Customer 0304,Delhi,Delhi,18-25,Returning
+C0305,Customer 0305,Ahmedabad,Gujarat,55+,Returning
+C0306,Customer 0306,Hyderabad,Telangana,18-25,New
+C0307,Customer 0307,Hyderabad,Telangana,36-45,Loyal
+C0308,Customer 0308,Ahmedabad,Gujarat,18-25,Loyal
+C0309,Customer 0309,Bengaluru,Karnataka,36-45,Loyal
+C0310,Customer 0310,Lucknow,Uttar Pradesh,26-35,Returning
+C0311,Customer 0311,Pune,Maharashtra,55+,New
+C0312,Customer 0312,Delhi,Delhi,36-45,New
+C0313,Customer 0313,Pune,Maharashtra,18-25,New
+C0314,Customer 0314,Hyderabad,Telangana,55+,Loyal
+C0315,Customer 0315,Lucknow,Uttar Pradesh,36-45,Returning
+C0316,Customer 0316,Pune,Maharashtra,46-55,Loyal
+C0317,Customer 0317,Hyderabad,Telangana,46-55,Returning
+C0318,Customer 0318,Jaipur,Rajasthan,55+,Returning
+C0319,Customer 0319,Ahmedabad,Gujarat,18-25,Loyal
+C0320,Customer 0320,Mumbai,Maharashtra,46-55,Loyal
+C0321,Customer 0321,Chennai,Tamil Nadu,55+,Returning
+C0322,Customer 0322,Mumbai,Maharashtra,18-25,New
+C0323,Customer 0323,Lucknow,Uttar Pradesh,55+,New
+C0324,Customer 0324,Hyderabad,Telangana,55+,New
+C0325,Customer 0325,Delhi,Delhi,46-55,Loyal
+C0326,Customer 0326,Ahmedabad,Gujarat,36-45,New
+C0327,Customer 0327,Lucknow,Uttar Pradesh,46-55,Loyal
+C0328,Customer 0328,Ahmedabad,Gujarat,18-25,Returning
+C0329,Customer 0329,Chennai,Tamil Nadu,46-55,Returning
+C0330,Customer 0330,Chennai,Tamil Nadu,18-25,New
+C0331,Customer 0331,Chennai,Tamil Nadu,46-55,Loyal
+C0332,Customer 0332,Ahmedabad,Gujarat,36-45,Loyal
+C0333,Customer 0333,Kolkata,West Bengal,55+,New
+C0334,Customer 0334,Ahmedabad,Gujarat,18-25,Returning
+C0335,Customer 0335,Hyderabad,Telangana,36-45,New
+C0336,Customer 0336,Kolkata,West Bengal,55+,New
+C0337,Customer 0337,Jaipur,Rajasthan,46-55,Returning
+C0338,Customer 0338,Mumbai,Maharashtra,26-35,Loyal
+C0339,Customer 0339,Chennai,Tamil Nadu,55+,Returning
+C0340,Customer 0340,Ahmedabad,Gujarat,18-25,New
+C0341,Customer 0341,Hyderabad,Telangana,55+,New
+C0342,Customer 0342,Hyderabad,Telangana,46-55,Loyal
+C0343,Customer 0343,Ahmedabad,Gujarat,18-25,New
+C0344,Customer 0344,Lucknow,Uttar Pradesh,26-35,Loyal
+C0345,Customer 0345,Delhi,Delhi,36-45,Loyal
+C0346,Customer 0346,Mumbai,Maharashtra,55+,Returning
+C0347,Customer 0347,Pune,Maharashtra,26-35,New
+C0348,Customer 0348,Ahmedabad,Gujarat,18-25,Loyal
+C0349,Customer 0349,Delhi,Delhi,46-55,Loyal
+C0350,Customer 0350,Hyderabad,Telangana,55+,Loyal
+C0351,Customer 0351,Hyderabad,Telangana,46-55,Returning
+C0352,Customer 0352,Ahmedabad,Gujarat,26-35,Returning
+C0353,Customer 0353,Jaipur,Rajasthan,26-35,Returning
+C0354,Customer 0354,Bengaluru,Karnataka,55+,Loyal
+C0355,Customer 0355,Delhi,Delhi,18-25,Returning
+C0356,Customer 0356,Kolkata,West Bengal,36-45,Loyal
+C0357,Customer 0357,Hyderabad,Telangana,18-25,Returning
+C0358,Customer 0358,Hyderabad,Telangana,55+,Loyal
+C0359,Customer 0359,Ahmedabad,Gujarat,26-35,Returning
+C0360,Customer 0360,Jaipur,Rajasthan,46-55,Returning
+C0361,Customer 0361,Chennai,Tamil Nadu,55+,Loyal
+C0362,Customer 0362,Kolkata,West Bengal,46-55,Returning
+C0363,Customer 0363,Bengaluru,Karnataka,26-35,Loyal
+C0364,Customer 0364,Kolkata,West Bengal,26-35,Returning
+C0365,Customer 0365,Mumbai,Maharashtra,36-45,Loyal
+C0366,Customer 0366,Ahmedabad,Gujarat,46-55,Returning
+C0367,Customer 0367,Delhi,Delhi,46-55,New
+C0368,Customer 0368,Delhi,Delhi,55+,Loyal
+C0369,Customer 0369,Chennai,Tamil Nadu,18-25,Returning
+C0370,Customer 0370,Pune,Maharashtra,55+,Returning
+C0371,Customer 0371,Mumbai,Maharashtra,26-35,Returning
+C0372,Customer 0372,Delhi,Delhi,18-25,Returning
+C0373,Customer 0373,Hyderabad,Telangana,36-45,Loyal
+C0374,Customer 0374,Kolkata,West Bengal,18-25,Returning
+C0375,Customer 0375,Jaipur,Rajasthan,46-55,Returning
+C0376,Customer 0376,Ahmedabad,Gujarat,55+,New
+C0377,Customer 0377,Lucknow,Uttar Pradesh,18-25,New
+C0378,Customer 0378,Hyderabad,Telangana,26-35,Loyal
+C0379,Customer 0379,Pune,Maharashtra,46-55,New
+C0380,Customer 0380,Pune,Maharashtra,46-55,New
+C0381,Customer 0381,Hyderabad,Telangana,18-25,New
+C0382,Customer 0382,Chennai,Tamil Nadu,18-25,Returning
+C0383,Customer 0383,Chennai,Tamil Nadu,36-45,Returning
+C0384,Customer 0384,Delhi,Delhi,26-35,Loyal
+C0385,Customer 0385,Kolkata,West Bengal,55+,Loyal
+C0386,Customer 0386,Delhi,Delhi,26-35,New
+C0387,Customer 0387,Pune,Maharashtra,55+,Returning
+C0388,Customer 0388,Lucknow,Uttar Pradesh,26-35,Returning
+C0389,Customer 0389,Lucknow,Uttar Pradesh,26-35,New
+C0390,Customer 0390,Ahmedabad,Gujarat,36-45,Returning
+C0391,Customer 0391,Hyderabad,Telangana,18-25,Returning
+C0392,Customer 0392,Hyderabad,Telangana,55+,New
+C0393,Customer 0393,Pune,Maharashtra,46-55,Returning
+C0394,Customer 0394,Lucknow,Uttar Pradesh,36-45,Loyal
+C0395,Customer 0395,Kolkata,West Bengal,36-45,Returning
+C0396,Customer 0396,Hyderabad,Telangana,26-35,Returning
+C0397,Customer 0397,Ahmedabad,Gujarat,18-25,New
+C0398,Customer 0398,Kolkata,West Bengal,55+,Returning
+C0399,Customer 0399,Lucknow,Uttar Pradesh,36-45,Loyal
+C0400,Customer 0400,Hyderabad,Telangana,18-25,Loyal
+C0401,Customer 0401,Kolkata,West Bengal,36-45,New
+C0402,Customer 0402,Lucknow,Uttar Pradesh,18-25,Loyal
+C0403,Customer 0403,Ahmedabad,Gujarat,36-45,New
+C0404,Customer 0404,Lucknow,Uttar Pradesh,36-45,New
+C0405,Customer 0405,Bengaluru,Karnataka,55+,Returning
+C0406,Customer 0406,Delhi,Delhi,18-25,Loyal
+C0407,Customer 0407,Mumbai,Maharashtra,36-45,Returning
+C0408,Customer 0408,Mumbai,Maharashtra,55+,Returning
+C0409,Customer 0409,Delhi,Delhi,18-25,Returning
+C0410,Customer 0410,Chennai,Tamil Nadu,46-55,New
+C0411,Customer 0411,Bengaluru,Karnataka,26-35,Loyal
+C0412,Customer 0412,Chennai,Tamil Nadu,55+,Loyal
+C0413,Customer 0413,Hyderabad,Telangana,26-35,Returning
+C0414,Customer 0414,Ahmedabad,Gujarat,36-45,Loyal
+C0415,Customer 0415,Chennai,Tamil Nadu,18-25,Returning
+C0416,Customer 0416,Pune,Maharashtra,26-35,New
+C0417,Customer 0417,Kolkata,West Bengal,55+,Returning
+C0418,Customer 0418,Pune,Maharashtra,46-55,New
+C0419,Customer 0419,Hyderabad,Telangana,55+,New
+C0420,Customer 0420,Ahmedabad,Gujarat,36-45,Loyal
+C0421,Customer 0421,Hyderabad,Telangana,55+,Returning
+C0422,Customer 0422,Chennai,Tamil Nadu,18-25,Loyal
+C0423,Customer 0423,Bengaluru,Karnataka,46-55,New
+C0424,Customer 0424,Lucknow,Uttar Pradesh,55+,Returning
+C0425,Customer 0425,Lucknow,Uttar Pradesh,26-35,Loyal
+C0426,Customer 0426,Pune,Maharashtra,46-55,Loyal
+C0427,Customer 0427,Hyderabad,Telangana,46-55,New
+C0428,Customer 0428,Delhi,Delhi,18-25,New
+C0429,Customer 0429,Hyderabad,Telangana,46-55,New
+C0430,Customer 0430,Pune,Maharashtra,26-35,Loyal
+C0431,Customer 0431,Delhi,Delhi,46-55,Returning
+C0432,Customer 0432,Chennai,Tamil Nadu,55+,Returning
+C0433,Customer 0433,Lucknow,Uttar Pradesh,26-35,Returning
+C0434,Customer 0434,Pune,Maharashtra,46-55,Loyal
+C0435,Customer 0435,Kolkata,West Bengal,36-45,New
+C0436,Customer 0436,Chennai,Tamil Nadu,26-35,Returning
+C0437,Customer 0437,Ahmedabad,Gujarat,26-35,Returning
+C0438,Customer 0438,Pune,Maharashtra,36-45,Loyal
+C0439,Customer 0439,Chennai,Tamil Nadu,18-25,Returning
+C0440,Customer 0440,Hyderabad,Telangana,26-35,New
+C0441,Customer 0441,Ahmedabad,Gujarat,18-25,Loyal
+C0442,Customer 0442,Bengaluru,Karnataka,55+,New
+C0443,Customer 0443,Mumbai,Maharashtra,36-45,New
+C0444,Customer 0444,Delhi,Delhi,55+,New
+C0445,Customer 0445,Pune,Maharashtra,55+,New
+C0446,Customer 0446,Lucknow,Uttar Pradesh,26-35,New
+C0447,Customer 0447,Chennai,Tamil Nadu,26-35,Loyal
+C0448,Customer 0448,Mumbai,Maharashtra,36-45,New
+C0449,Customer 0449,Delhi,Delhi,55+,Returning
+C0450,Customer 0450,Delhi,Delhi,18-25,Loyal
+C0451,Customer 0451,Mumbai,Maharashtra,26-35,New
+C0452,Customer 0452,Chennai,Tamil Nadu,26-35,Loyal
+C0453,Customer 0453,Chennai,Tamil Nadu,18-25,New
+C0454,Customer 0454,Hyderabad,Telangana,18-25,New
+C0455,Customer 0455,Kolkata,West Bengal,55+,New
+C0456,Customer 0456,Pune,Maharashtra,46-55,Returning
+C0457,Customer 0457,Chennai,Tamil Nadu,55+,Loyal
+C0458,Customer 0458,Pune,Maharashtra,46-55,Loyal
+C0459,Customer 0459,Bengaluru,Karnataka,55+,New
+C0460,Customer 0460,Jaipur,Rajasthan,36-45,Returning
+C0461,Customer 0461,Mumbai,Maharashtra,18-25,Returning
+C0462,Customer 0462,Kolkata,West Bengal,46-55,Loyal
+C0463,Customer 0463,Pune,Maharashtra,46-55,Loyal
+C0464,Customer 0464,Ahmedabad,Gujarat,18-25,New
+C0465,Customer 0465,Chennai,Tamil Nadu,55+,New
+C0466,Customer 0466,Pune,Maharashtra,26-35,Returning
+C0467,Customer 0467,Lucknow,Uttar Pradesh,55+,Loyal
+C0468,Customer 0468,Chennai,Tamil Nadu,46-55,Loyal
+C0469,Customer 0469,Jaipur,Rajasthan,36-45,Returning
+C0470,Customer 0470,Jaipur,Rajasthan,55+,Returning
+C0471,Customer 0471,Pune,Maharashtra,18-25,Loyal
+C0472,Customer 0472,Jaipur,Rajasthan,26-35,Returning
+C0473,Customer 0473,Ahmedabad,Gujarat,26-35,Returning
+C0474,Customer 0474,Chennai,Tamil Nadu,46-55,Returning
+C0475,Customer 0475,Kolkata,West Bengal,18-25,Returning
+C0476,Customer 0476,Kolkata,West Bengal,36-45,Loyal
+C0477,Customer 0477,Hyderabad,Telangana,36-45,New
+C0478,Customer 0478,Ahmedabad,Gujarat,18-25,New
+C0479,Customer 0479,Pune,Maharashtra,18-25,Returning
+C0480,Customer 0480,Pune,Maharashtra,36-45,New
+C0481,Customer 0481,Jaipur,Rajasthan,18-25,Loyal
+C0482,Customer 0482,Jaipur,Rajasthan,55+,Returning
+C0483,Customer 0483,Pune,Maharashtra,46-55,Returning
+C0484,Customer 0484,Kolkata,West Bengal,18-25,Returning
+C0485,Customer 0485,Lucknow,Uttar Pradesh,36-45,Returning
+C0486,Customer 0486,Pune,Maharashtra,55+,Loyal
+C0487,Customer 0487,Bengaluru,Karnataka,26-35,Loyal
+C0488,Customer 0488,Ahmedabad,Gujarat,26-35,New
+C0489,Customer 0489,Chennai,Tamil Nadu,55+,Returning
+C0490,Customer 0490,Pune,Maharashtra,36-45,Loyal
+C0491,Customer 0491,Bengaluru,Karnataka,46-55,Loyal
+C0492,Customer 0492,Lucknow,Uttar Pradesh,55+,Loyal
+C0493,Customer 0493,Jaipur,Rajasthan,18-25,Loyal
+C0494,Customer 0494,Hyderabad,Telangana,18-25,New
+C0495,Customer 0495,Hyderabad,Telangana,36-45,Returning
+C0496,Customer 0496,Chennai,Tamil Nadu,18-25,New
+C0497,Customer 0497,Delhi,Delhi,55+,Loyal
+C0498,Customer 0498,Kolkata,West Bengal,18-25,New
+C0499,Customer 0499,Mumbai,Maharashtra,18-25,Loyal
+C0500,Customer 0500,Jaipur,Rajasthan,26-35,Returning
+C0501,Customer 0501,Kolkata,West Bengal,46-55,Returning
+C0502,Customer 0502,Delhi,Delhi,36-45,Returning
+C0503,Customer 0503,Chennai,Tamil Nadu,55+,Loyal
+C0504,Customer 0504,Pune,Maharashtra,18-25,New
+C0505,Customer 0505,Delhi,Delhi,55+,New
+C0506,Customer 0506,Pune,Maharashtra,36-45,Returning
+C0507,Customer 0507,Kolkata,West Bengal,46-55,Loyal
+C0508,Customer 0508,Ahmedabad,Gujarat,46-55,Returning
+C0509,Customer 0509,Bengaluru,Karnataka,55+,New
+C0510,Customer 0510,Chennai,Tamil Nadu,46-55,New
+C0511,Customer 0511,Hyderabad,Telangana,55+,Returning
+C0512,Customer 0512,Jaipur,Rajasthan,36-45,New
+C0513,Customer 0513,Bengaluru,Karnataka,46-55,Loyal
+C0514,Customer 0514,Mumbai,Maharashtra,18-25,New
+C0515,Customer 0515,Hyderabad,Telangana,26-35,New
+C0516,Customer 0516,Hyderabad,Telangana,36-45,Returning
+C0517,Customer 0517,Pune,Maharashtra,18-25,Returning
+C0518,Customer 0518,Kolkata,West Bengal,26-35,New
+C0519,Customer 0519,Kolkata,West Bengal,55+,Loyal
+C0520,Customer 0520,Bengaluru,Karnataka,55+,Loyal
+C0521,Customer 0521,Chennai,Tamil Nadu,18-25,Returning
+C0522,Customer 0522,Mumbai,Maharashtra,46-55,New
+C0523,Customer 0523,Ahmedabad,Gujarat,18-25,Returning
+C0524,Customer 0524,Lucknow,Uttar Pradesh,46-55,Loyal
+C0525,Customer 0525,Kolkata,West Bengal,46-55,Returning
+C0526,Customer 0526,Pune,Maharashtra,46-55,New
+C0527,Customer 0527,Chennai,Tamil Nadu,26-35,Loyal
+C0528,Customer 0528,Ahmedabad,Gujarat,36-45,New
+C0529,Customer 0529,Kolkata,West Bengal,18-25,New
+C0530,Customer 0530,Kolkata,West Bengal,55+,Returning
+C0531,Customer 0531,Jaipur,Rajasthan,18-25,Returning
+C0532,Customer 0532,Hyderabad,Telangana,36-45,New
+C0533,Customer 0533,Chennai,Tamil Nadu,26-35,New
+C0534,Customer 0534,Jaipur,Rajasthan,18-25,Loyal
+C0535,Customer 0535,Jaipur,Rajasthan,26-35,Returning
+C0536,Customer 0536,Chennai,Tamil Nadu,26-35,New
+C0537,Customer 0537,Pune,Maharashtra,26-35,Returning
+C0538,Customer 0538,Bengaluru,Karnataka,26-35,Loyal
+C0539,Customer 0539,Delhi,Delhi,18-25,New
+C0540,Customer 0540,Ahmedabad,Gujarat,46-55,Loyal
+C0541,Customer 0541,Lucknow,Uttar Pradesh,46-55,Loyal
+C0542,Customer 0542,Lucknow,Uttar Pradesh,55+,Returning
+C0543,Customer 0543,Chennai,Tamil Nadu,26-35,Returning
+C0544,Customer 0544,Pune,Maharashtra,46-55,Returning
+C0545,Customer 0545,Hyderabad,Telangana,36-45,Loyal
+C0546,Customer 0546,Mumbai,Maharashtra,36-45,Loyal
+C0547,Customer 0547,Pune,Maharashtra,36-45,Returning
+C0548,Customer 0548,Ahmedabad,Gujarat,18-25,New
+C0549,Customer 0549,Chennai,Tamil Nadu,36-45,New
+C0550,Customer 0550,Pune,Maharashtra,55+,Loyal
+C0551,Customer 0551,Jaipur,Rajasthan,46-55,Returning
+C0552,Customer 0552,Lucknow,Uttar Pradesh,55+,Loyal
+C0553,Customer 0553,Mumbai,Maharashtra,46-55,Loyal
+C0554,Customer 0554,Bengaluru,Karnataka,36-45,Loyal
+C0555,Customer 0555,Ahmedabad,Gujarat,55+,New
+C0556,Customer 0556,Mumbai,Maharashtra,46-55,New
+C0557,Customer 0557,Chennai,Tamil Nadu,18-25,Loyal
+C0558,Customer 0558,Delhi,Delhi,18-25,New
+C0559,Customer 0559,Ahmedabad,Gujarat,46-55,Loyal
+C0560,Customer 0560,Jaipur,Rajasthan,55+,New
+C0561,Customer 0561,Chennai,Tamil Nadu,36-45,Returning
+C0562,Customer 0562,Kolkata,West Bengal,46-55,Returning
+C0563,Customer 0563,Lucknow,Uttar Pradesh,18-25,Loyal
+C0564,Customer 0564,Chennai,Tamil Nadu,18-25,Returning
+C0565,Customer 0565,Pune,Maharashtra,55+,Loyal
+C0566,Customer 0566,Kolkata,West Bengal,36-45,Returning
+C0567,Customer 0567,Lucknow,Uttar Pradesh,26-35,Returning
+C0568,Customer 0568,Pune,Maharashtra,55+,Loyal
+C0569,Customer 0569,Delhi,Delhi,36-45,Returning
+C0570,Customer 0570,Kolkata,West Bengal,26-35,Loyal
+C0571,Customer 0571,Pune,Maharashtra,36-45,Loyal
+C0572,Customer 0572,Kolkata,West Bengal,36-45,New
+C0573,Customer 0573,Jaipur,Rajasthan,18-25,Loyal
+C0574,Customer 0574,Kolkata,West Bengal,55+,Returning
+C0575,Customer 0575,Mumbai,Maharashtra,36-45,Returning
+C0576,Customer 0576,Delhi,Delhi,26-35,Returning
+C0577,Customer 0577,Ahmedabad,Gujarat,26-35,New
+C0578,Customer 0578,Delhi,Delhi,26-35,New
+C0579,Customer 0579,Hyderabad,Telangana,18-25,Loyal
+C0580,Customer 0580,Jaipur,Rajasthan,55+,New
+C0581,Customer 0581,Chennai,Tamil Nadu,55+,New
+C0582,Customer 0582,Lucknow,Uttar Pradesh,46-55,New
+C0583,Customer 0583,Delhi,Delhi,26-35,Loyal
+C0584,Customer 0584,Lucknow,Uttar Pradesh,26-35,Loyal
+C0585,Customer 0585,Ahmedabad,Gujarat,18-25,Returning
+C0586,Customer 0586,Chennai,Tamil Nadu,26-35,Returning
+C0587,Customer 0587,Lucknow,Uttar Pradesh,36-45,Loyal
+C0588,Customer 0588,Ahmedabad,Gujarat,26-35,Loyal
+C0589,Customer 0589,Bengaluru,Karnataka,36-45,Returning
+C0590,Customer 0590,Bengaluru,Karnataka,36-45,Loyal
+C0591,Customer 0591,Lucknow,Uttar Pradesh,46-55,Returning
+C0592,Customer 0592,Hyderabad,Telangana,46-55,Loyal
+C0593,Customer 0593,Jaipur,Rajasthan,46-55,New
+C0594,Customer 0594,Bengaluru,Karnataka,55+,New
+C0595,Customer 0595,Hyderabad,Telangana,18-25,Loyal
+C0596,Customer 0596,Ahmedabad,Gujarat,36-45,Loyal
+C0597,Customer 0597,Pune,Maharashtra,55+,New
+C0598,Customer 0598,Hyderabad,Telangana,18-25,New
+C0599,Customer 0599,Hyderabad,Telangana,46-55,Loyal
+C0600,Customer 0600,Delhi,Delhi,46-55,New
+C0601,Customer 0601,Bengaluru,Karnataka,46-55,Returning
+C0602,Customer 0602,Mumbai,Maharashtra,46-55,New
+C0603,Customer 0603,Kolkata,West Bengal,55+,Returning
+C0604,Customer 0604,Bengaluru,Karnataka,46-55,New
+C0605,Customer 0605,Chennai,Tamil Nadu,26-35,New
+C0606,Customer 0606,Chennai,Tamil Nadu,18-25,Loyal
+C0607,Customer 0607,Chennai,Tamil Nadu,26-35,New
+C0608,Customer 0608,Mumbai,Maharashtra,36-45,Returning
+C0609,Customer 0609,Delhi,Delhi,46-55,Returning
+C0610,Customer 0610,Lucknow,Uttar Pradesh,18-25,New
+C0611,Customer 0611,Mumbai,Maharashtra,36-45,New
+C0612,Customer 0612,Delhi,Delhi,55+,Loyal
+C0613,Customer 0613,Lucknow,Uttar Pradesh,55+,Returning
+C0614,Customer 0614,Pune,Maharashtra,36-45,New
+C0615,Customer 0615,Hyderabad,Telangana,18-25,New
+C0616,Customer 0616,Bengaluru,Karnataka,46-55,Loyal
+C0617,Customer 0617,Lucknow,Uttar Pradesh,46-55,New
+C0618,Customer 0618,Pune,Maharashtra,46-55,Loyal
+C0619,Customer 0619,Jaipur,Rajasthan,18-25,Loyal
+C0620,Customer 0620,Jaipur,Rajasthan,55+,New
+C0621,Customer 0621,Delhi,Delhi,36-45,Returning
+C0622,Customer 0622,Mumbai,Maharashtra,55+,Returning
+C0623,Customer 0623,Bengaluru,Karnataka,55+,Returning
+C0624,Customer 0624,Delhi,Delhi,18-25,Loyal
+C0625,Customer 0625,Chennai,Tamil Nadu,18-25,Loyal
+C0626,Customer 0626,Jaipur,Rajasthan,55+,Loyal
+C0627,Customer 0627,Jaipur,Rajasthan,18-25,Returning
+C0628,Customer 0628,Ahmedabad,Gujarat,18-25,Loyal
+C0629,Customer 0629,Kolkata,West Bengal,36-45,Returning
+C0630,Customer 0630,Mumbai,Maharashtra,36-45,New
+C0631,Customer 0631,Chennai,Tamil Nadu,26-35,Loyal
+C0632,Customer 0632,Pune,Maharashtra,55+,Loyal
+C0633,Customer 0633,Chennai,Tamil Nadu,26-35,New
+C0634,Customer 0634,Chennai,Tamil Nadu,55+,Returning
+C0635,Customer 0635,Delhi,Delhi,46-55,Loyal
+C0636,Customer 0636,Ahmedabad,Gujarat,26-35,New
+C0637,Customer 0637,Pune,Maharashtra,46-55,New
+C0638,Customer 0638,Hyderabad,Telangana,26-35,New
+C0639,Customer 0639,Bengaluru,Karnataka,18-25,Returning
+C0640,Customer 0640,Hyderabad,Telangana,55+,Returning
+C0641,Customer 0641,Jaipur,Rajasthan,46-55,Returning
+C0642,Customer 0642,Mumbai,Maharashtra,26-35,Returning
+C0643,Customer 0643,Chennai,Tamil Nadu,18-25,Loyal
+C0644,Customer 0644,Chennai,Tamil Nadu,36-45,New
+C0645,Customer 0645,Chennai,Tamil Nadu,46-55,Returning
+C0646,Customer 0646,Ahmedabad,Gujarat,46-55,Returning
+C0647,Customer 0647,Delhi,Delhi,46-55,Loyal
+C0648,Customer 0648,Ahmedabad,Gujarat,36-45,Loyal
+C0649,Customer 0649,Hyderabad,Telangana,18-25,Loyal
+C0650,Customer 0650,Kolkata,West Bengal,18-25,Returning
+C0651,Customer 0651,Lucknow,Uttar Pradesh,26-35,Loyal
+C0652,Customer 0652,Hyderabad,Telangana,36-45,New
+C0653,Customer 0653,Pune,Maharashtra,36-45,Loyal
+C0654,Customer 0654,Hyderabad,Telangana,36-45,Returning
+C0655,Customer 0655,Lucknow,Uttar Pradesh,46-55,New
+C0656,Customer 0656,Ahmedabad,Gujarat,36-45,Returning
+C0657,Customer 0657,Mumbai,Maharashtra,36-45,Loyal
+C0658,Customer 0658,Kolkata,West Bengal,36-45,Loyal
+C0659,Customer 0659,Mumbai,Maharashtra,18-25,Loyal
+C0660,Customer 0660,Kolkata,West Bengal,36-45,Loyal
+C0661,Customer 0661,Delhi,Delhi,18-25,New
+C0662,Customer 0662,Lucknow,Uttar Pradesh,46-55,New
+C0663,Customer 0663,Delhi,Delhi,18-25,New
+C0664,Customer 0664,Chennai,Tamil Nadu,36-45,Returning
+C0665,Customer 0665,Lucknow,Uttar Pradesh,18-25,Loyal
+C0666,Customer 0666,Delhi,Delhi,46-55,Returning
+C0667,Customer 0667,Chennai,Tamil Nadu,46-55,New
+C0668,Customer 0668,Lucknow,Uttar Pradesh,26-35,Loyal
+C0669,Customer 0669,Chennai,Tamil Nadu,46-55,Returning
+C0670,Customer 0670,Hyderabad,Telangana,26-35,New
+C0671,Customer 0671,Mumbai,Maharashtra,26-35,Returning
+C0672,Customer 0672,Jaipur,Rajasthan,46-55,Loyal
+C0673,Customer 0673,Pune,Maharashtra,36-45,Returning
+C0674,Customer 0674,Ahmedabad,Gujarat,26-35,Loyal
+C0675,Customer 0675,Hyderabad,Telangana,46-55,New
+C0676,Customer 0676,Pune,Maharashtra,26-35,New
+C0677,Customer 0677,Ahmedabad,Gujarat,26-35,Loyal
+C0678,Customer 0678,Ahmedabad,Gujarat,18-25,Loyal
+C0679,Customer 0679,Chennai,Tamil Nadu,36-45,Loyal
+C0680,Customer 0680,Pune,Maharashtra,55+,Loyal
+C0681,Customer 0681,Hyderabad,Telangana,36-45,New
+C0682,Customer 0682,Delhi,Delhi,36-45,Loyal
+C0683,Customer 0683,Bengaluru,Karnataka,18-25,New
+C0684,Customer 0684,Delhi,Delhi,26-35,Returning
+C0685,Customer 0685,Mumbai,Maharashtra,36-45,Loyal
+C0686,Customer 0686,Lucknow,Uttar Pradesh,36-45,Returning
+C0687,Customer 0687,Jaipur,Rajasthan,26-35,Loyal
+C0688,Customer 0688,Pune,Maharashtra,18-25,Returning
+C0689,Customer 0689,Kolkata,West Bengal,46-55,Loyal
+C0690,Customer 0690,Kolkata,West Bengal,46-55,Loyal
+C0691,Customer 0691,Pune,Maharashtra,26-35,Returning
+C0692,Customer 0692,Pune,Maharashtra,46-55,Returning
+C0693,Customer 0693,Jaipur,Rajasthan,36-45,New
+C0694,Customer 0694,Jaipur,Rajasthan,55+,New
+C0695,Customer 0695,Delhi,Delhi,46-55,Loyal
+C0696,Customer 0696,Mumbai,Maharashtra,18-25,Loyal
+C0697,Customer 0697,Delhi,Delhi,36-45,New
+C0698,Customer 0698,Delhi,Delhi,36-45,Loyal
+C0699,Customer 0699,Bengaluru,Karnataka,36-45,Loyal
+C0700,Customer 0700,Hyderabad,Telangana,18-25,Returning
+C0701,Customer 0701,Bengaluru,Karnataka,55+,Returning
+C0702,Customer 0702,Delhi,Delhi,36-45,Loyal
+C0703,Customer 0703,Jaipur,Rajasthan,18-25,Loyal
+C0704,Customer 0704,Delhi,Delhi,55+,Loyal
+C0705,Customer 0705,Delhi,Delhi,26-35,Loyal
+C0706,Customer 0706,Lucknow,Uttar Pradesh,55+,Returning
+C0707,Customer 0707,Lucknow,Uttar Pradesh,18-25,New
+C0708,Customer 0708,Pune,Maharashtra,18-25,Loyal
+C0709,Customer 0709,Lucknow,Uttar Pradesh,36-45,Loyal
+C0710,Customer 0710,Bengaluru,Karnataka,55+,Returning
+C0711,Customer 0711,Lucknow,Uttar Pradesh,18-25,Returning
+C0712,Customer 0712,Jaipur,Rajasthan,36-45,Loyal
+C0713,Customer 0713,Hyderabad,Telangana,46-55,New
+C0714,Customer 0714,Kolkata,West Bengal,36-45,Returning
+C0715,Customer 0715,Pune,Maharashtra,18-25,New
+C0716,Customer 0716,Ahmedabad,Gujarat,46-55,Returning
+C0717,Customer 0717,Ahmedabad,Gujarat,26-35,Returning
+C0718,Customer 0718,Lucknow,Uttar Pradesh,26-35,Returning
+C0719,Customer 0719,Chennai,Tamil Nadu,36-45,Returning
+C0720,Customer 0720,Delhi,Delhi,36-45,Loyal
+C0721,Customer 0721,Jaipur,Rajasthan,18-25,Returning
+C0722,Customer 0722,Bengaluru,Karnataka,46-55,New
+C0723,Customer 0723,Hyderabad,Telangana,46-55,New
+C0724,Customer 0724,Delhi,Delhi,18-25,New
+C0725,Customer 0725,Hyderabad,Telangana,46-55,Loyal
+C0726,Customer 0726,Kolkata,West Bengal,26-35,New
+C0727,Customer 0727,Chennai,Tamil Nadu,55+,Loyal
+C0728,Customer 0728,Chennai,Tamil Nadu,26-35,New
+C0729,Customer 0729,Ahmedabad,Gujarat,55+,Returning
+C0730,Customer 0730,Ahmedabad,Gujarat,36-45,Returning
+C0731,Customer 0731,Mumbai,Maharashtra,18-25,Returning
+C0732,Customer 0732,Jaipur,Rajasthan,46-55,New
+C0733,Customer 0733,Bengaluru,Karnataka,55+,Returning
+C0734,Customer 0734,Mumbai,Maharashtra,18-25,Returning
+C0735,Customer 0735,Ahmedabad,Gujarat,55+,Loyal
+C0736,Customer 0736,Ahmedabad,Gujarat,36-45,Loyal
+C0737,Customer 0737,Mumbai,Maharashtra,18-25,Returning
+C0738,Customer 0738,Delhi,Delhi,36-45,Loyal
+C0739,Customer 0739,Chennai,Tamil Nadu,46-55,Returning
+C0740,Customer 0740,Mumbai,Maharashtra,46-55,New
+C0741,Customer 0741,Lucknow,Uttar Pradesh,55+,New
+C0742,Customer 0742,Chennai,Tamil Nadu,55+,Returning
+C0743,Customer 0743,Pune,Maharashtra,46-55,Loyal
+C0744,Customer 0744,Ahmedabad,Gujarat,55+,Returning
+C0745,Customer 0745,Lucknow,Uttar Pradesh,55+,New
+C0746,Customer 0746,Delhi,Delhi,18-25,Returning
+C0747,Customer 0747,Chennai,Tamil Nadu,36-45,Loyal
+C0748,Customer 0748,Chennai,Tamil Nadu,26-35,New
+C0749,Customer 0749,Lucknow,Uttar Pradesh,55+,Returning
+C0750,Customer 0750,Jaipur,Rajasthan,18-25,New
+C0751,Customer 0751,Mumbai,Maharashtra,26-35,Loyal
+C0752,Customer 0752,Chennai,Tamil Nadu,46-55,Loyal
+C0753,Customer 0753,Ahmedabad,Gujarat,26-35,Loyal
+C0754,Customer 0754,Jaipur,Rajasthan,26-35,Returning
+C0755,Customer 0755,Lucknow,Uttar Pradesh,36-45,New
+C0756,Customer 0756,Kolkata,West Bengal,55+,Loyal
+C0757,Customer 0757,Hyderabad,Telangana,55+,Returning
+C0758,Customer 0758,Jaipur,Rajasthan,55+,Loyal
+C0759,Customer 0759,Ahmedabad,Gujarat,55+,Returning
+C0760,Customer 0760,Ahmedabad,Gujarat,18-25,Returning
+C0761,Customer 0761,Chennai,Tamil Nadu,18-25,Returning
+C0762,Customer 0762,Lucknow,Uttar Pradesh,36-45,Loyal
+C0763,Customer 0763,Mumbai,Maharashtra,55+,Returning
+C0764,Customer 0764,Hyderabad,Telangana,55+,Loyal
+C0765,Customer 0765,Bengaluru,Karnataka,18-25,Loyal
+C0766,Customer 0766,Ahmedabad,Gujarat,26-35,Loyal
+C0767,Customer 0767,Lucknow,Uttar Pradesh,46-55,New
+C0768,Customer 0768,Bengaluru,Karnataka,18-25,Loyal
+C0769,Customer 0769,Pune,Maharashtra,26-35,New
+C0770,Customer 0770,Ahmedabad,Gujarat,36-45,Returning
+C0771,Customer 0771,Delhi,Delhi,46-55,Loyal
+C0772,Customer 0772,Bengaluru,Karnataka,46-55,Loyal
+C0773,Customer 0773,Lucknow,Uttar Pradesh,46-55,Loyal
+C0774,Customer 0774,Mumbai,Maharashtra,26-35,Loyal
+C0775,Customer 0775,Bengaluru,Karnataka,55+,Returning
+C0776,Customer 0776,Ahmedabad,Gujarat,55+,Returning
+C0777,Customer 0777,Chennai,Tamil Nadu,26-35,Returning
+C0778,Customer 0778,Jaipur,Rajasthan,36-45,Loyal
+C0779,Customer 0779,Chennai,Tamil Nadu,36-45,Loyal
+C0780,Customer 0780,Ahmedabad,Gujarat,26-35,New
+C0781,Customer 0781,Hyderabad,Telangana,55+,Returning
+C0782,Customer 0782,Bengaluru,Karnataka,36-45,Returning
+C0783,Customer 0783,Bengaluru,Karnataka,46-55,Returning
+C0784,Customer 0784,Ahmedabad,Gujarat,36-45,Loyal
+C0785,Customer 0785,Hyderabad,Telangana,36-45,New
+C0786,Customer 0786,Lucknow,Uttar Pradesh,55+,Returning
+C0787,Customer 0787,Kolkata,West Bengal,36-45,New
+C0788,Customer 0788,Hyderabad,Telangana,18-25,Returning
+C0789,Customer 0789,Pune,Maharashtra,36-45,Returning
+C0790,Customer 0790,Hyderabad,Telangana,46-55,New
+C0791,Customer 0791,Bengaluru,Karnataka,55+,Returning
+C0792,Customer 0792,Jaipur,Rajasthan,36-45,New
+C0793,Customer 0793,Pune,Maharashtra,55+,Loyal
+C0794,Customer 0794,Lucknow,Uttar Pradesh,26-35,New
+C0795,Customer 0795,Mumbai,Maharashtra,55+,New
+C0796,Customer 0796,Bengaluru,Karnataka,18-25,New
+C0797,Customer 0797,Kolkata,West Bengal,36-45,Loyal
+C0798,Customer 0798,Ahmedabad,Gujarat,18-25,Loyal
+C0799,Customer 0799,Delhi,Delhi,18-25,Loyal
+C0800,Customer 0800,Delhi,Delhi,46-55,Loyal
+C0801,Customer 0801,Ahmedabad,Gujarat,46-55,Loyal
+C0802,Customer 0802,Bengaluru,Karnataka,36-45,Returning
+C0803,Customer 0803,Hyderabad,Telangana,18-25,New
+C0804,Customer 0804,Lucknow,Uttar Pradesh,26-35,Loyal
+C0805,Customer 0805,Mumbai,Maharashtra,26-35,Returning
+C0806,Customer 0806,Delhi,Delhi,18-25,Returning
+C0807,Customer 0807,Ahmedabad,Gujarat,26-35,Loyal
+C0808,Customer 0808,Hyderabad,Telangana,18-25,New
+C0809,Customer 0809,Hyderabad,Telangana,55+,Loyal
+C0810,Customer 0810,Pune,Maharashtra,36-45,Returning
+C0811,Customer 0811,Ahmedabad,Gujarat,55+,Loyal
+C0812,Customer 0812,Ahmedabad,Gujarat,26-35,Loyal
+C0813,Customer 0813,Ahmedabad,Gujarat,36-45,New
+C0814,Customer 0814,Pune,Maharashtra,36-45,New
+C0815,Customer 0815,Ahmedabad,Gujarat,36-45,Loyal
+C0816,Customer 0816,Delhi,Delhi,18-25,Loyal
+C0817,Customer 0817,Chennai,Tamil Nadu,36-45,Loyal
+C0818,Customer 0818,Bengaluru,Karnataka,26-35,Loyal
+C0819,Customer 0819,Kolkata,West Bengal,46-55,Loyal
+C0820,Customer 0820,Chennai,Tamil Nadu,18-25,Returning
+C0821,Customer 0821,Pune,Maharashtra,26-35,New
+C0822,Customer 0822,Ahmedabad,Gujarat,36-45,New
+C0823,Customer 0823,Mumbai,Maharashtra,36-45,Returning
+C0824,Customer 0824,Bengaluru,Karnataka,46-55,Returning
+C0825,Customer 0825,Chennai,Tamil Nadu,36-45,Loyal
+C0826,Customer 0826,Lucknow,Uttar Pradesh,18-25,Returning
+C0827,Customer 0827,Chennai,Tamil Nadu,26-35,New
+C0828,Customer 0828,Pune,Maharashtra,46-55,Returning
+C0829,Customer 0829,Delhi,Delhi,46-55,Loyal
+C0830,Customer 0830,Jaipur,Rajasthan,36-45,Loyal
+C0831,Customer 0831,Pune,Maharashtra,36-45,Returning
+C0832,Customer 0832,Lucknow,Uttar Pradesh,26-35,New
+C0833,Customer 0833,Delhi,Delhi,46-55,New
+C0834,Customer 0834,Ahmedabad,Gujarat,55+,Returning
+C0835,Customer 0835,Kolkata,West Bengal,55+,Returning
+C0836,Customer 0836,Jaipur,Rajasthan,26-35,New
+C0837,Customer 0837,Lucknow,Uttar Pradesh,18-25,Loyal
+C0838,Customer 0838,Ahmedabad,Gujarat,55+,Loyal
+C0839,Customer 0839,Chennai,Tamil Nadu,18-25,Loyal
+C0840,Customer 0840,Pune,Maharashtra,18-25,Loyal
+C0841,Customer 0841,Jaipur,Rajasthan,26-35,Loyal
+C0842,Customer 0842,Jaipur,Rajasthan,26-35,New
+C0843,Customer 0843,Chennai,Tamil Nadu,55+,Returning
+C0844,Customer 0844,Pune,Maharashtra,26-35,Loyal
+C0845,Customer 0845,Lucknow,Uttar Pradesh,46-55,New
+C0846,Customer 0846,Jaipur,Rajasthan,46-55,New
+C0847,Customer 0847,Ahmedabad,Gujarat,26-35,Loyal
+C0848,Customer 0848,Kolkata,West Bengal,46-55,Loyal
+C0849,Customer 0849,Mumbai,Maharashtra,55+,Returning
+C0850,Customer 0850,Hyderabad,Telangana,18-25,Returning
